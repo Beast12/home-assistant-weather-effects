@@ -1,0 +1,1 @@
+# home-assistastant-weather-effects
