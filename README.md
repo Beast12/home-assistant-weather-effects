@@ -2,6 +2,30 @@
 
 Bring the current outdoor weather onto your Home Assistant screen. Rain falls across the frontend, fog drifts in, and clear nights show a few stars. The effect updates when your weather entity changes. You can still click and tap through the overlay, and devices with Reduce Motion enabled skip it.
 
+## Effect previews
+
+These frames show the actual effects on a sample dashboard. Rain, snow, hail, clouds, fog, and wind animate in Home Assistant.
+
+| Rain | Downpour | Thunderstorm with rain |
+| --- | --- | --- |
+| ![Thin diagonal rain streaks](previews/rainy.webp) | ![Dense rain with a dim haze](previews/pouring.webp) | ![Heavy rain under dark cloud cover](previews/lightning-rainy.webp) |
+
+| Snow | Sleet | Hail |
+| --- | --- | --- |
+| ![Soft white flakes across the dashboard](previews/snowy.webp) | ![A mix of snowflakes and rain streaks](previews/snowy-rainy.webp) | ![Small bright ice pellets](previews/hail.webp) |
+
+| Cloudy | Fog | Thunderstorm |
+| --- | --- | --- |
+| ![Soft cloud cover across the top](previews/cloudy.webp) | ![Bands of mist across the lower dashboard](previews/fog.webp) | ![Dark cloud cover across the top](previews/lightning.webp) |
+
+| Sunny | Partly cloudy | Clear night |
+| --- | --- | --- |
+| ![Warm light in the upper right](previews/sunny.webp) | ![Warm light with clouds](previews/partlycloudy.webp) | ![Faint stars across the upper dashboard](previews/clear-night.webp) |
+
+| Partly cloudy at night | Wind | Wind and clouds |
+| --- | --- | --- |
+| ![Faint stars behind drifting cloud cover](previews/partly-cloudy-night.webp) | ![Short horizontal gust streaks](previews/windy.webp) | ![Horizontal gusts and overhead clouds](previews/windy-variant.webp) |
+
 ## Install
 
 1. Copy `weather-effects.js` into your Home Assistant configuration folder under `www/`. Create that folder if needed.
